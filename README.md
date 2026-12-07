@@ -5,7 +5,7 @@ A curated directory of survey, NPS/CSAT and in-product feedback-survey tools.
 ## 📑 Table of Contents
 
 - [Experience Management (2)](#experience-management)
-- [In-Product Surveys (4)](#in-product-surveys)
+- [In-Product Surveys (5)](#in-product-surveys)
 - [NPS & CSAT (2)](#nps--csat)
 - [Open Source (3)](#open-source)
 - [Research Panels (2)](#research-panels)
@@ -21,6 +21,7 @@ A curated directory of survey, NPS/CSAT and in-product feedback-survey tools.
 
 - [Hotjar](https://www.hotjar.com/) - Product experience insights platform offering heatmaps, session recordings, and in-product surveys. Used by product and UX teams to understand user behavior and collect feedback. ([Read more](/details/hotjar.md)) `Freemium` `Paid` `API` `In-Product Surveys` `User Experience` `Heatmaps`
 - [Pendo](https://www.pendo.io/) - Product experience platform that combines in-app guides, analytics, and user surveys. Helps product teams collect feedback and measure sentiment inside their applications. ([Read more](/details/pendo.md)) `Paid` `Enterprise` `API` `In-Product Surveys` `Product Analytics` `User Feedback`
+- [PLG OS](https://www.plgos.com/) - Product-led growth toolkit for SaaS with in-app NPS, CSAT and micro-surveys triggered by user behaviour, alongside onboarding checklists, referrals and gamification. Installs as React embeds or via API. ([Read more](/details/plg-os.md)) `Freemium` `API` `In-Product Surveys` `NPS` `SaaS` `User Feedback`
 - [Refiner](https://refiner.io/) - In-app survey and user feedback tool for SaaS companies, delivering micro-surveys based on user behavior. Supports NPS, CSAT, and feature feedback with segmentation and integrations. ([Read more](/details/refiner.md)) `Paid` `API` `In-Product Surveys` `SaaS` `User Feedback`
 - [Survicate](https://www.survicate.com/) - In-product and website survey tool for capturing contextual user feedback at specific touchpoints. Includes targeting rules, response analytics, and integrations with CRM and product platforms. ([Read more](/details/survicate.md)) `Freemium` `Paid` `API` `In-Product Surveys` `User Feedback`
 
